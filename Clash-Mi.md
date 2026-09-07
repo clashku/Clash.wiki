@@ -55,27 +55,27 @@ Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平�
 
 点击界面我的配置旁边的➕图标，如下图所示。
 
-![alt](url)
+![Clash Mi 我的配置](https://github.com/user-attachments/assets/22f0bf12-5207-40e4-951d-5a7d3bb32848)
 
 在弹出的窗口选择添加配置链接选项，如下图所示。
 
-![alt](url)
+![Clash Mi 添加配置链接](https://github.com/user-attachments/assets/65c55157-b3d4-4e6e-98f7-eabc38a7f332)
 
 在配置链接/内容处输入刚才复制的 URL 连接地址，备注处随便输入一个好记的名字即可，如下图所示。
 
-![alt](url)
+![Clash Mi 添加配置链接编辑](https://github.com/user-attachments/assets/458f50a8-fb5b-4194-a95b-c5b994fa9554)
 
 #### 成功导入配置文件
 
 无论是远程配置文件方式导入节点，还是通过扫描二维码导入节点及本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
 
-![alt](url)
+![Clash Mi 成功导入配置文件](https://github.com/user-attachments/assets/02d7bb9e-ff78-44f3-b655-5fde5c0ae8fb)
 
 ### 启用代理
 
 点击主界面最右上角的按钮开启系统代理，如下图所示。
 
-![alt](url)
+![Clash Mi 开启系统代理](https://github.com/user-attachments/assets/b7ac94d9-0c91-45d7-9dcb-8f0e13b617b9)
 
 #### 选择代理节点
 
@@ -89,11 +89,11 @@ Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平�
 
 在主界面代理选项处选择代理节点，如下图所示。
 
-![alt](url)
+![Clash Mi 代理](https://github.com/user-attachments/assets/b035ba20-5510-4e9d-bdb0-b7e43a41171d)
 
 随后在弹出的窗口选择合适的代理即可，如下图所示。
 
-![alt](url)
+![Clash Mi 选择代理节点](https://github.com/user-attachments/assets/96463696-0cf3-4f38-aaba-cc5cd506334f)
 
 ## 更多推荐
 

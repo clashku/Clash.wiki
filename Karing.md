@@ -41,21 +41,21 @@ Karing 是一款基于 sing-box 内核开发的开源、全平台代理客户端
 
 点击软件首页的添加配置，如下图所示。
 
-![alt](url)
+![Karing 添加配置](https://github.com/user-attachments/assets/f67f7058-fa15-455d-9db5-4abf4e378dca)
 
 随后在添加配置页面点击添加配置链接，如下图所示。
 
-![alt](url)
+![Karing 添加配置链接](https://github.com/user-attachments/assets/da936812-6ea6-423d-9be0-e1655242a34f)
 
 在添加配置链接页面输入配置链接即节点订阅地址即可，如下图所示。
 
-![alt](url)
+![Karing 添加配置链接详情](https://github.com/user-attachments/assets/b2f1c21d-536f-4760-9801-f9fbe4d71918)
 
 ### 启用代理
 
 点击软件底部按钮即可开启系统代理，如下图所示。
 
-![alt](url)
+![Karing 启用代理](https://github.com/user-attachments/assets/bd439493-e8f5-45ee-bc2d-8cb0d91407b1)
 
 #### 分流模式
 

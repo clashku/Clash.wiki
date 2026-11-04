@@ -1,35 +1,17 @@
-<div align="center">
-  <h1>Clash for Android 与安卓替代下载</h1>
-  <p><b>CFA 停更了，迁到 Clash Meta for Android 或 FlClash</b></p>
-</div>
+# Clash for Android 之后
 
-安卓别再用停更的 Clash for Android 硬撑。迁到 **Clash Meta for Android** 最省事；想统一 UI 可以试 FlClash。
+CFA（Clash for Android）停更以后，很多人还捏着旧 APK。能打开算你运气好；新节点、新协议经常直接吃不下。
 
-## CFA 别硬撑
-能开备份包，但新节点经常吃不下。迁 **Clash Meta for Android** 最省心。
+迁法其实就两条：
 
-| 客户端 | 还能用吗 | 平台 | 备注 |
-|---|---|---|---|
-| [Clash for Android](https://github.com/clashku/Clash/wiki/Clash-for-Android) | 别当主力 | Android | 仅备份 |
-| [Clash Meta for Android](https://github.com/clashku/Clash/wiki/Clash-Meta-For-Android) | 还能用 | Android | 优先 |
-| [FlClash](https://github.com/clashku/Clash/wiki/FlClash) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
-| [v2rayNG](https://github.com/clashku/Clash/wiki/v2rayNG) | 还能用 | Android | 看喜好 |
-| [Bettbox](https://github.com/clashku/Clash/wiki/Bettbox) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
-| [Clash Mi](https://github.com/clashku/Clash/wiki/Clash-Mi) | 还能用 | Win / Mac / Linux / iOS / Android | 看喜好 |
-| [Clash Nyanpasu](https://github.com/clashku/Clash/wiki/Clash-Nyanpasu) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Clash Verge Rev](https://github.com/clashku/Clash/wiki/Clash-Verge-Rev) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Clash Verge](https://github.com/clashku/Clash/wiki/Clash-Verge) | 别当主力 | Win / Mac / Linux | 仅备份 |
-| [Clash for Windows](https://github.com/clashku/Clash/wiki/Clash-for-Windows) | 别当主力 | Win / Mac / Linux | 仅备份 |
-| [ClashX Meta](https://github.com/clashku/Clash/wiki/ClashX-Meta) | 还能用 | macOS | 看喜好 |
-| [ClashX](https://github.com/clashku/Clash/wiki/ClashX) | 别当主力 | macOS | 仅备份 |
-| [Karing](https://github.com/clashku/Clash/wiki/Karing) | 还能用 | 多端含 iOS | 看喜好 |
-| [Sparkle](https://github.com/clashku/Clash/wiki/Sparkle) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Surfboard](https://github.com/clashku/Clash/wiki/Surfboard) | 还能用 | Android | 看喜好 |
-| [V2rayU](https://github.com/clashku/Clash/wiki/V2rayU) | 还能用 | macOS | 看喜好 |
-| [v2rayN](https://github.com/clashku/Clash/wiki/v2rayN) | 还能用 | Win / Mac / Linux | 看喜好 |
+1. **稳妥**：换 [Clash Meta for Android](https://github.com/clashku/Clash/wiki/Clash-Meta-For-Android)，订阅重新贴一次  
+2. **想换皮**：试 [FlClash](https://github.com/clashku/Clash/wiki/FlClash) 或 [Surfboard](https://github.com/clashku/Clash/wiki/Surfboard) / [v2rayNG](https://github.com/clashku/Clash/wiki/v2rayNG)
 
-## 订阅可以先从这些瞅瞅
+电脑那边别连带停更——桌面用 [Clash Verge Rev](https://github.com/clashku/Clash/wiki/Clash-Verge-Rev) 就行。CFA 备份页：[Clash for Android](https://github.com/clashku/Clash/wiki/Clash-for-Android)。
 
+其它页（Bettbox、Clash Mi、Nyanpasu、Karing…）在侧栏，用得到再点。
+
+### 订阅可以先从这些瞅瞅
 - **扬帆云**：年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。 → [链接](https://clashku-github.affout.com/yangfanyun/)
 - **疾风云**：年付低至9元/月。便宜IPLC专线机场，晚高峰不卡，能解锁ChatGPT及流媒体。 → [链接](https://clashku-github.affout.com/jfcloud/)
 - **大哥云**：年付低至7元/月。5年稳定老牌机场，国内中转隧道，解锁流媒体及ChatGPT工具。 → [链接](https://clashku-github.affout.com/dageyun/)

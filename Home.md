@@ -1,4 +1,4 @@
-# Clash for Android 之后换 Clash Meta for Android
+# Clash Meta for Android 怎么选（CFA 迁完）
 
 CFA（[[Clash-for-Android|Clash for Android]]）停更以后，很多人还捏着旧 APK。能打开算运气；新节点、新协议经常直接解析失败。迁法其实不复杂，但顺序别反。
 
@@ -13,9 +13,9 @@ CFA（[[Clash-for-Android|Clash for Android]]）停更以后，很多人还捏�
 
 - 订阅链接在浏览器能下载（不是登录页 HTML）。  
 - 旧 CFA 里有没有「本地改过的规则」——有的话截图或导出，新客户端要重做。  
-- 手机是不是开了「省电限制」；Clash Meta 壳后台被杀表现为「锁屏就断」。
+- 手机是不是开了「省电限制」；Clash Meta 客户端后台被杀表现为「锁屏就断」。
 
-## 桌面别用停更壳硬撑
+## 桌面别用停更客户端硬撑
 
 电脑侧优先 [[Clash-Verge-Rev|Clash Verge Rev]]；Mac 菜单栏 [[ClashX-Meta|ClashX Meta]]。备份查阅：[[Clash-for-Windows|Clash for Windows]] · [[Clash-Verge|Clash Verge]] · [[ClashX|ClashX]]。多端/iOS：[[Clash-Mi|Clash Mi]] · [[Karing|Karing]]。其它：[[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[v2rayN|v2rayN]] · [[V2rayU|V2rayU]]。
 
